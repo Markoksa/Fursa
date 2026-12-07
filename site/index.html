@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fursa · فرصة — opportunities for students, everywhere</title>
+<meta name="description" content="Internships, scholarships, hackathons, remote junior jobs and free certificates from open sources, filterable by your country.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%237c3aed'/%3E%3Cpath d='M9 22V10h13M9 16h9' stroke='%23c6ff3d' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>try{var q=new URLSearchParams(location.search),t=q.get('theme')||localStorage.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#0a0912;--bg2:#12101f;--card:#161326;--card2:#1d1933;--line:#2a2545;--tx:#f3f1ff;--mut:#9b95bd;--ac:#c6ff3d;--acx:#0a0912;--vi:#8b5cf6;--glow:rgba(139,92,246,.35);--r:20px;
+--c-job:#38bdf8;--c-internship:#c6ff3d;--c-scholarship:#f0abfc;--c-hackathon:#fb923c;--c-certificate:#5eead4}
+[data-theme=light]{--bg:#f6f4ff;--bg2:#ece8ff;--card:#fff;--card2:#f3f0ff;--line:#ddd6fb;--tx:#17132b;--mut:#6b6690;--ac:#5b21b6;--acx:#fff;--vi:#7c3aed;--glow:rgba(124,58,237,.18);
+--c-job:#0369a1;--c-internship:#4d7c0f;--c-scholarship:#a21caf;--c-hackathon:#c2410c;--c-certificate:#0f766e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.5 Inter,"IBM Plex Sans Arabic",system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 80% -10%,var(--glow),transparent),radial-gradient(40% 40% at 0% 30%,rgba(198,255,61,.07),transparent)}
+.bg:after{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:28px 28px;opacity:.45;mask-image:linear-gradient(#000 0,transparent 55%)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px "Space Grotesk","IBM Plex Sans Arabic";letter-spacing:-.02em}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--vi);display:grid;place-items:center;box-shadow:0 6px 24px var(--glow)}
+.logo i svg{width:18px}
+.logo small{color:var(--mut);font-weight:500;font-size:15px}
+.nr{display:flex;gap:8px}
+.ib{height:40px;min-width:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 13px inherit;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:.2s}
+.ib:hover{border-color:var(--vi);transform:translateY(-1px)}
+.ib.on{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+.hero{padding:30px 0 10px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:6px 14px 6px 10px;border-radius:999px;font-size:13px;color:var(--mut)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px rgba(198,255,61,.2);animation:p 2s infinite}
+@keyframes p{50%{box-shadow:0 0 0 8px rgba(198,255,61,0)}}
+h1{font:700 clamp(40px,7.2vw,88px)/.98 "Space Grotesk","IBM Plex Sans Arabic";letter-spacing:-.045em;margin:20px 0 16px;max-width:900px}
+[dir=rtl] h1{letter-spacing:0;line-height:1.15}
+h1 em{font-style:normal;color:var(--ac);position:relative;white-space:nowrap}
+[data-theme=light] h1 em{background:linear-gradient(90deg,#7c3aed,#c026d3);-webkit-background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:clamp(16px,2vw,20px);max-width:620px}
+.stats{display:flex;gap:34px;margin-top:22px;flex-wrap:wrap}
+.stats div{font:700 34px "Space Grotesk";letter-spacing:-.03em}
+.stats span{display:block;font:500 13px Inter,"IBM Plex Sans Arabic";color:var(--mut);letter-spacing:0}
+.panel{position:sticky;top:10px;z-index:20;margin:26px 0 8px;padding:12px;border-radius:26px;background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:0 20px 60px -20px rgba(0,0,0,.5)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 280px;position:relative}
+.search svg{position:absolute;inset-inline-start:16px;top:50%;translate:0 -50%;width:18px;color:var(--mut)}
+input,select{width:100%;height:48px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:500 15px inherit;font-family:inherit;padding:0 16px;outline:0;transition:.2s}
+.search input{padding-inline-start:46px}
+input:focus,select:focus{border-color:var(--vi);box-shadow:0 0 0 4px var(--glow)}
+select{width:auto;min-width:170px;cursor:pointer}
+.chips{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chip{flex:none;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--tx);font:600 14px inherit;font-family:inherit;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--vi)}
+.chip .d{width:8px;height:8px;border-radius:50%;background:var(--c,var(--mut))}
+.chip em{font-style:normal;color:var(--mut);font-size:12px}
+.chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.chip.on em{color:inherit;opacity:.6}
+.meta{display:flex;justify-content:space-between;align-items:center;margin:20px 0 14px;color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;padding-bottom:70px}
+.card{position:relative;display:flex;flex-direction:column;gap:12px;padding:22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);text-decoration:none;color:inherit;transition:.25s;overflow:hidden;animation:in .5s both}
+@keyframes in{from{opacity:0;translate:0 12px}}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--c);opacity:.9}
+.card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 18px 50px -18px var(--c)}
+.top{display:flex;justify-content:space-between;align-items:center}
+.tag{font:700 11px Inter,"IBM Plex Sans Arabic";letter-spacing:.08em;text-transform:uppercase;color:var(--c);display:inline-flex;gap:7px;align-items:center}
+.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.save{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.save:hover{color:var(--tx);border-color:var(--vi)}
+.save.on{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+.save svg{width:16px}
+.card h3{font:700 19px/1.25 "Space Grotesk","IBM Plex Sans Arabic";letter-spacing:-.015em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.org{color:var(--mut);font-size:14px;font-weight:500}
+.sum{color:var(--mut);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.f{font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--card2);color:var(--tx);border:1px solid var(--line)}
+.f.hot{background:rgba(251,146,60,.14);border-color:rgba(251,146,60,.5);color:#fb923c}
+.f.money{background:rgba(198,255,61,.12);border-color:rgba(198,255,61,.4);color:var(--ac)}
+[data-theme=light] .f.money{background:#ede9fe}
+.foot{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--mut)}
+.go{font-weight:700;color:var(--tx);display:inline-flex;gap:6px;align-items:center}
+.go svg{width:16px;transition:.2s}
+.card:hover .go svg{translate:4px 0}
+[dir=rtl] .go svg{scale:-1 1}[dir=rtl] .card:hover .go svg{translate:-4px 0}
+.empty{grid-column:1/-1;text-align:center;padding:70px 0;color:var(--mut)}
+.empty b{display:block;font:700 28px "Space Grotesk";color:var(--tx);margin-bottom:6px}
+.more{display:block;margin:0 auto 80px;height:50px;padding:0 30px}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--tx)}
+.sk{height:230px;border-radius:var(--r);background:linear-gradient(100deg,var(--card) 30%,var(--card2) 50%,var(--card) 70%);background-size:200% 100%;animation:sh 1.3s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+@media(max-width:640px){.wrap{padding:0 16px}.grid{grid-template-columns:1fr}.stats{gap:22px}.stats div{font-size:28px}select{flex:1 1 40%;min-width:0}#country{flex-basis:100%}#sort{flex:1 1 44%}#remote{flex:1 1 44%}#savedBtn{flex:1 1 100%}.logo small{display:none}.panel{top:6px;border-radius:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.am{position:fixed;inset:0;z-index:100;background:rgba(5,4,12,.62);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+.am.open{display:flex}
+.ad{width:min(460px,100%);max-height:92vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:0 40px 100px -20px rgba(0,0,0,.7);animation:in .3s both}
+.ad h2{font:700 26px "Space Grotesk","IBM Plex Sans Arabic";letter-spacing:-.02em;margin-bottom:4px}
+.ad p.s{color:var(--mut);font-size:14px;margin-bottom:16px}
+.ad .tabs{display:flex;gap:6px;background:var(--card2);padding:5px;border-radius:999px;margin-bottom:16px}
+.ad .tabs button{flex:1;height:38px;border:0;border-radius:999px;background:transparent;color:var(--mut);font:600 14px inherit;font-family:inherit;cursor:pointer}
+.ad .tabs button.on{background:var(--tx);color:var(--bg)}
+.ad label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:12px 0 6px}
+.ad input,.ad select{width:100%;min-width:0}
+.ad .btn{width:100%;height:50px;margin-top:16px;border:0;border-radius:16px;background:var(--ac);color:var(--acx);font:700 15px inherit;font-family:inherit;cursor:pointer}
+.ad .btn.alt{background:transparent;color:var(--tx);border:1px solid var(--line);margin-top:10px}
+.ad .btn:disabled{opacity:.5}
+.ad .err{color:#fb7185;font-size:13px;min-height:18px;margin-top:10px}
+.ad .ok{color:var(--ac);font-weight:600}
+.ad .sec{border-top:1px dashed var(--line);margin-top:18px;padding-top:6px}
+.ad .tchips{display:flex;flex-wrap:wrap;gap:6px}
+.ad .tchips button{height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--tx);font:600 13px inherit;font-family:inherit;cursor:pointer}
+.ad .tchips button.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.ad .sw{display:flex;justify-content:space-between;align-items:center;padding:9px 0;font-size:14px}
+.ad .sw button{width:46px;height:26px;border-radius:999px;border:0;background:var(--line);position:relative;cursor:pointer}
+.ad .sw button:after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.ad .sw button.on{background:var(--vi)}.ad .sw button.on:after{inset-inline-start:23px}
+.ad .x{float:inline-end;background:none;border:0;color:var(--mut);font-size:22px;cursor:pointer}
+.tgl{display:block;text-align:center;text-decoration:none;line-height:50px}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="wrap">
+<nav>
+ <div class="logo"><i><svg viewBox="0 0 24 24" fill="none" stroke="#c6ff3d" stroke-width="3.2" stroke-linecap="round"><path d="M6 20V5h12M6 12h9"/></svg></i>Fursa <small>· فرصة</small></div>
+ <div class="nr"><button class="ib" id="lang">العربية</button><button class="ib" id="theme" aria-label="theme">☾</button></div>
+</nav>
+<header class="hero">
+ <span class="pill"><b></b><span data-i="live">Updated daily from open sources</span></span>
+ <h1><span data-i="h1a">Your next</span> <em data-i="h1b">opportunity</em> <span data-i="h1c">is already out there.</span></h1>
+ <p class="sub" data-i="sub">Internships, scholarships, hackathons, junior remote jobs and free certificates in one place. Pick your country and see only what you can apply to.</p>
+ <div class="stats"><div id="s1">0<span data-i="st1">open listings</span></div><div id="s2">0<span data-i="st2">hackathon prizes tracked</span></div><div id="s3">0<span data-i="st3">sources</span></div></div>
+</header>
+<section class="panel">
+ <div class="row">
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" data-p="ph" placeholder="Search: python, design, Germany…"></label>
+  <select id="country" aria-label="Country"></select>
+  <select id="sort"><option value="new" data-i="s_new">Newest</option><option value="dl" data-i="s_dl">Deadline soon</option></select>
+  <button class="ib" id="remote" data-i="remote">Remote only</button>
+  <button class="ib" id="savedBtn">★ <span data-i="saved">Saved</span> <span id="sc"></span></button>
+ </div>
+ <div class="chips" id="chips"></div>
+</section>
+<div class="meta"><span id="count"></span><span id="upd"></span></div>
+<main class="grid" id="grid"></main>
+<button class="ib more" id="more" hidden data-i="more">Show more</button>
+</div>
+<footer><div class="wrap"><span><span data-i="foot">Built with public APIs and RSS feeds, refreshed once a day, not real time. Always check the original listing before you apply.</span><br><a href="https://remoteok.com" rel="noopener">Remote OK</a> · <a href="https://remotive.com" rel="noopener">Remotive</a> · <span data-i="foot2">Remote jobs from Remote OK and Remotive. Remotive listings are delayed by 24 hours.</span></span><span><a href="/privacy">Privacy · الخصوصية</a> · <a href="/terms">Terms · الشروط</a> · Fursa · open source · <a href="https://github.com/" rel="noopener">GitHub</a></span></div></footer>
+<script>
+const T={en:{live:"Updated daily from open sources",h1a:"Your next",h1b:"opportunity",h1c:"is already out there.",sub:"Internships, scholarships, hackathons, junior remote jobs and free certificates in one place. Pick your country and see only what you can apply to.",st1:"open listings",st2:"hackathon prizes tracked",st3:"sources",s_new:"Newest",s_dl:"Deadline soon",remote:"Remote only",saved:"Saved",more:"Show more",foot:"Built with public APIs and RSS feeds, refreshed once a day, not real time. Always check the original listing before you apply.",foot2:"Remote jobs from Remote OK and Remotive. Remotive listings are delayed by 24 hours.",ph:"Search: python, design, Germany…",all:"All",anyc:"Any country",tg:"Telegram alerts",res:"results",upd:"Updated",apply:"Apply",left:"d left",today:"Last day",via:"via",rem:"Remote",chk:"Check eligibility",glob:"Worldwide",none:"Nothing here yet",none2:"Try another country or clear the search.",types:{job:"Jobs",internship:"Internships",scholarship:"Scholarships",hackathon:"Hackathons",certificate:"Certificates"},tl:{job:"Junior job",internship:"Internship",scholarship:"Scholarship",hackathon:"Hackathon",certificate:"Free certificate"}},
+ar:{live:"بتتحدث يوميًا من مصادر مفتوحة",h1a:"فرصتك",h1b:"الجاية",h1c:"موجودة فعلًا.",sub:"تدريبات ومنح وهاكاثونات وشغل ريموت للمبتدئين وشهادات مجانية في مكان واحد. اختار بلدك وشوف اللي تقدر تقدم عليه بس.",st1:"فرصة مفتوحة",st2:"جوايز هاكاثونات",st3:"مصادر",s_new:"الأحدث",s_dl:"أقرب ميعاد",remote:"ريموت فقط",saved:"المحفوظ",more:"عرض المزيد",foot:"مبني على APIs وRSS عامة، بتتحدث مرة كل يوم مش لحظيًا. راجع الإعلان الأصلي قبل ما تقدم.",foot2:"وظائف ريموت من Remote OK وRemotive. إعلانات Remotive بتتأخر 24 ساعة.",ph:"ابحث: python, تصميم, ألمانيا…",all:"الكل",anyc:"أي بلد",tg:"تنبيهات تيليجرام",res:"نتيجة",upd:"آخر تحديث",apply:"قدّم",left:"يوم متبقي",today:"آخر يوم",via:"من",rem:"ريموت",chk:"راجع شروط التقديم",glob:"كل العالم",none:"مفيش نتائج",none2:"جرّب بلد تاني أو امسح البحث.",types:{job:"وظائف",internship:"تدريبات",scholarship:"منح",hackathon:"هاكاثونات",certificate:"شهادات"},tl:{job:"وظيفة مبتدئين",internship:"تدريب",scholarship:"منحة",hackathon:"هاكاثون",certificate:"شهادة مجانية"}}};
+let CLIST=[];
+const $=s=>document.querySelector(s);let L=localStorage.lang||"en",TH=localStorage.theme||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");
+let DATA=[],st={type:"all",q:"",c:"",sort:"new",remote:false,saved:false,n:24},SAVED=new Set(JSON.parse(localStorage.saved||"[]"));
+const COL={job:"--c-job",internship:"--c-internship",scholarship:"--c-scholarship",hackathon:"--c-hackathon",certificate:"--c-certificate"};
+const ICON={save:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',arr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>'};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function applyLang(){document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(e=>e.textContent=T[L][e.dataset.i]);document.querySelectorAll("[data-p]").forEach(e=>e.placeholder=T[L][e.dataset.p]);$("#lang").textContent=L=="ar"?"English":"العربية";fillCountry();render()}
+function applyTheme(){document.documentElement.dataset.theme=TH;$("#theme").textContent=TH=="dark"?"☾":"☀"}
+function fillCountry(){const s=$("#country");s.innerHTML=`<option value="">${T[L].anyc}</option>`+CLIST.map(c=>`<option value="${c.code}" ${st.c==c.code?"selected":""}>${c[L]}</option>`).join("")}
+function blob(i){return(i.title+" "+i.org+" "+i.location+" "+(i.tags||[]).join(" ")+" "+i.summary).toLowerCase()}
+function openTo(i,c){return !c||i.eligible.includes("*")||i.eligible.includes(c)}
+function days(i){if(!i.deadline)return null;return Math.ceil((new Date(i.deadline)-new Date(new Date().toDateString()))/864e5)}
+function filtered(skipType){let r=DATA.filter(i=>(skipType||st.type=="all"||i.type==st.type)&&(!st.remote||i.remote)&&(!st.saved||SAVED.has(i.id))&&openTo(i,st.c)&&(!st.q||st.q.toLowerCase().split(/\s+/).every(w=>blob(i).includes(w))));
+ return r}
+function sorted(r){return r.sort(st.sort=="dl"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):(a,b)=>(b.posted||"0").localeCompare(a.posted||"0")||(a.type>b.type?1:-1))}
+function mix(r){/* keep hackathons from drowning everything on the "All" tab */ if(st.type!="all"||st.sort!="new")return r;const o={},out=[];r.forEach(i=>(o[i.type]=o[i.type]||[]).push(i));const ks=Object.keys(o);let k=0;while(out.length<r.length){ks.forEach(t=>{if(o[t].length)out.push(o[t].shift())})}return out}
+function card(i,n){const t=T[L],d=days(i);const f=[];
+ if(d!==null)f.push(`<span class="f ${d<=7?"hot":""}">${d<=0?t.today:d+" "+t.left}</span>`);
+ if(i.prize)f.push(`<span class="f money">${esc(i.prize)}</span>`);
+ const w=/^(worldwide|online|international|open to all)$/i.test(i.location),lc=w?t.glob:(i.location&&!/check listing|see listing|region or country/i.test(i.location)?i.location:""),chk=!i.eligible.length;if(i.remote&&!w)f.push(`<span class="f">${t.rem}</span>`);if(lc)f.push(`<span class="f">${esc(lc)}</span>`);if(chk)f.push(`<span class="f">${t.chk}</span>`);
+ if(i.verified)f.push(`<span class="f" title="${esc(i.verified)}">✓ ${esc(i.verified.slice(5).replace("-","/"))}</span>`);
+ (i.tags||[]).filter(x=>x.length<24&&!/call for|deadline/i.test(x)).slice(0,2).forEach(x=>f.push(`<span class="f">${esc(x)}</span>`));
+ return `<a class="card" style="--c:var(${COL[i.type]});animation-delay:${Math.min(n,12)*35}ms" href="${esc(/^https?:\/\//i.test(i.url)?i.url:"#")}" target="_blank" rel="noopener"><div class="top"><span class="tag">${t.tl[i.type]}</span><button class="save ${SAVED.has(i.id)?"on":""}" data-id="${esc(i.id)}" aria-label="save">${ICON.save}</button></div><div><h3>${esc(i.title)}</h3><div class="org">${esc(i.org)}</div></div><p class="sum">${esc(i.summary)}</p><div class="facts">${f.join("")}</div><div class="foot"><span>${t.via} ${esc(i.source)}</span><span class="go">${t.apply} ${ICON.arr}</span></div></a>`}
+function render(){if(!DATA.length)return;const t=T[L];
+ const base=filtered(true),cnt={all:base.length};base.forEach(i=>cnt[i.type]=(cnt[i.type]||0)+1);
+ $("#chips").innerHTML=["all","internship","scholarship","hackathon","job","certificate"].map(k=>`<button class="chip ${st.type==k?"on":""}" data-t="${k}" ${k!="all"?`style="--c:var(${COL[k]})"`:""}>${k!="all"?'<span class="d"></span>':""}${k=="all"?t.all:t.types[k]} <em>${cnt[k]||0}</em></button>`).join("");
+ const r=mix(sorted(filtered()));$("#count").textContent=r.length+" "+t.res;
+ $("#grid").innerHTML=r.length?r.slice(0,st.n).map(card).join(""):`<div class="empty"><b>${t.none}</b>${t.none2}</div>`;
+ $("#more").hidden=r.length<=st.n;$("#sc").textContent=SAVED.size||"";$("#savedBtn").classList.toggle("on",st.saved);$("#remote").classList.toggle("on",st.remote)}
+function anim(el,to,fmt=x=>x){const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/900),v=to*(1-Math.pow(1-p,3));el.firstChild.textContent=fmt(Math.round(v));if(p<1)requestAnimationFrame(f)})(t0)}
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(b){st.type=b.dataset.t;st.n=24;render()}};
+$("#grid").onclick=e=>{const b=e.target.closest(".save");if(b){e.preventDefault();const id=b.dataset.id;SAVED.has(id)?SAVED.delete(id):SAVED.add(id);localStorage.saved=JSON.stringify([...SAVED]);render()}};
+$("#q").oninput=e=>{st.q=e.target.value.trim();st.n=24;render()};
+$("#country").onchange=e=>{st.c=e.target.value;st.n=24;render()};
+$("#sort").onchange=e=>{st.sort=e.target.value;render()};
+$("#remote").onclick=()=>{st.remote=!st.remote;render()};
+$("#savedBtn").onclick=()=>{st.saved=!st.saved;render()};
+$("#more").onclick=()=>{st.n+=24;render()};
+$("#lang").onclick=()=>{L=L=="en"?"ar":"en";localStorage.lang=L;applyLang()};
+$("#theme").onclick=()=>{TH=TH=="dark"?"light":"dark";localStorage.theme=TH;applyTheme()};
+const P=new URLSearchParams(location.search);if(P.has('still'))document.head.insertAdjacentHTML('beforeend','<style>*{animation:none!important}</style>');if(P.get('theme'))TH=P.get('theme');if(P.get('lang'))L=P.get('lang');if(P.get('type'))st.type=P.get('type');if(P.get('c'))st.c=P.get('c');if(P.get('q')){st.q=P.get('q');$('#q').value=st.q}
+applyTheme();applyLang();$("#grid").innerHTML='<div class="sk"></div>'.repeat(6);
+fetch("data.json").then(r=>r.json()).then(d=>{DATA=d.items;CLIST=d.countries||[];fillCountry();if(d.bot){const a=document.createElement('a');a.className='ib on';a.href='https://t.me/'+d.bot;a.target='_blank';a.rel='noopener';a.textContent='✈ '+T[L].tg;document.querySelector('.nr').prepend(a)}
+ const usd=DATA.filter(i=>i.type=="hackathon"&&i.prize).reduce((a,i)=>a+(parseInt(i.prize.replace(/[^0-9]/g,""))||0),0);
+ anim($("#s1"),DATA.length);anim($("#s2"),usd,x=>"$"+(x>=1e6?(x/1e6).toFixed(1)+"M":x>=1e3?Math.round(x/1e3)+"K":x));anim($("#s3"),(d.sources||[]).length||new Set(DATA.map(i=>i.source)).size);
+ $("#upd").textContent=T[L].upd+" "+new Date(d.updated).toLocaleDateString(L=="ar"?"ar-EG":"en",{day:"numeric",month:"short"});render()});
+</script>
+
+<div class="am" id="am"><div class="ad" id="ad" role="dialog" aria-modal="true"></div></div>
+<script>
+(function(){
+window.__page_render=()=>render();
+const AT={en:{si:"Sign in",su:"Create account",email:"Email",pw:"Password",pwh:"At least 8 characters",login:"Sign in",signup:"Create account",out:"Sign out",acct:"Your account",acs:"Your filters and alerts live here and follow you to Telegram.",country:"Country",types:"Types",kw:"Keywords",kwh:"python, design",remote:"Remote only",alerts:"Alerts on",digest:"Daily digest instead of instant alerts",remind:"Remind me before saved deadlines",tg:"Telegram",tgs:"Link one Telegram account. It will use these settings and your saved listings.",tgc:"Connect Telegram",tgon:"Telegram connected",tgoff:"Disconnect",tgopen:"Open Telegram and press Start",tgw:"Waiting for you to press Start in Telegram. The link works once for 10 minutes.",saved:"Saved",any:"Any country",e_bad_login:"Wrong email or password.",e_email_taken:"This email already has an account.",e_bad_email:"Enter a valid email.",e_weak_password:"Password needs at least 8 characters.",e_slow_down:"Too many tries. Wait a few minutes.",e_x:"Something went wrong. Try again.",forgot:"Forgot password?",fs:"Enter your email and we will send a reset link.",fsend:"Send reset link",fok:"If this email has an account, a reset link is on its way. Check spam too.",back:"Back",np:"New password",rset:"Set new password",rok:"Password changed. Sign in with the new one.",vok:"Email confirmed. You can connect Telegram now.",vbad:"This confirmation link is invalid or expired. Open your account and press resend.",vun:"Confirm your email to connect Telegram. We sent you a link.",vres:"Resend email",vsent:"Sent. Check your inbox and spam.",terms:"By creating an account you accept the",and:"and",tt:"Terms",pp:"Privacy",del:"Delete my account",delw:"This permanently deletes your account, settings, saved listings and Telegram link. It cannot be undone.",delc:"Delete forever",e_bad_token:"This link is invalid or expired.",e_email_unverified:"Confirm your email first.",ver:"✓ Email confirmed",unv:"Email not confirmed",tl:{internship:"Internships",scholarship:"Scholarships",hackathon:"Hackathons",job:"Junior jobs",certificate:"Certificates"}},
+ar:{si:"دخول",su:"حساب جديد",email:"الإيميل",pw:"كلمة السر",pwh:"٨ حروف على الأقل",login:"دخول",signup:"إنشاء حساب",out:"خروج",acct:"حسابك",acs:"فلاترك وتنبيهاتك هنا وبتتبعك على تيليجرام.",country:"البلد",types:"الأنواع",kw:"كلمات",kwh:"python, design",remote:"ريموت فقط",alerts:"التنبيهات شغالة",digest:"ملخص يومي بدل التنبيه الفوري",remind:"فكرني قبل مواعيد المحفوظات",tg:"تيليجرام",tgs:"اربط حساب تيليجرام واحد. هيستخدم الإعدادات والمحفوظات دي.",tgc:"ربط تيليجرام",tgon:"تيليجرام مربوط",tgoff:"فك الربط",tgopen:"افتح تيليجرام واضغط Start",tgw:"مستني تضغط Start في تيليجرام. الرابط بيشتغل مرة واحدة لمدة ١٠ دقايق.",saved:"المحفوظ",any:"أي بلد",e_bad_login:"الإيميل أو كلمة السر غلط.",e_email_taken:"الإيميل ده عنده حساب بالفعل.",e_bad_email:"اكتب إيميل صحيح.",e_weak_password:"كلمة السر لازم ٨ حروف على الأقل.",e_slow_down:"محاولات كتير. استنى كام دقيقة.",e_x:"حصل خطأ. جرب تاني.",forgot:"نسيت كلمة السر؟",fs:"اكتب إيميلك وهنبعتلك رابط إعادة التعيين.",fsend:"ابعت الرابط",fok:"لو الإيميل ده عليه حساب، الرابط في الطريق. شوف السبام كمان.",back:"رجوع",np:"كلمة السر الجديدة",rset:"حفظ كلمة السر",rok:"اتغيرت كلمة السر. ادخل بالجديدة.",vok:"الإيميل اتأكد. تقدر تربط تيليجرام دلوقتي.",vbad:"رابط التأكيد ده غلط أو انتهى. افتح حسابك واضغط إعادة الإرسال.",vun:"أكد إيميلك عشان تربط تيليجرام. بعتنالك رابط.",vres:"ابعت الرابط تاني",vsent:"اتبعت. شوف الوارد والسبام.",terms:"بإنشاء الحساب إنت موافق على",and:"و",tt:"الشروط",pp:"الخصوصية",del:"مسح حسابي",delw:"ده بيمسح حسابك وإعداداتك والمحفوظات وربط تيليجرام نهائيا. مفيش رجوع.",delc:"امسح نهائيا",e_bad_token:"الرابط ده غلط أو انتهى.",e_email_unverified:"أكد إيميلك الأول.",ver:"✓ الإيميل متأكد",unv:"الإيميل مش متأكد",tl:{internship:"تدريبات",scholarship:"منح",hackathon:"هاكاثونات",job:"وظائف مبتدئين",certificate:"شهادات"}}};
+let NV=true,DEL=false,RT="",NOTE="",U=null,BOT="",mode="login",poll=null,link=null,busy=false;
+const api=(m,p,b)=>fetch("/api"+p,{method:m,headers:{"Content-Type":"application/json","X-Fursa":"1"},body:b?JSON.stringify(b):undefined,credentials:"same-origin"}).then(r=>r.json().then(j=>({ok:r.ok,j})).catch(()=>({ok:false,j:{}})));
+const A=()=>AT[L],q=s=>document.querySelector(s);
+function btn(){let b=q("#acct");if(!b){b=document.createElement("button");b.className="ib";b.id="acct";b.onclick=open;q(".nr").prepend(b)}b.textContent=U?"👤 "+U.email.split("@")[0].slice(0,12):A().si;b.classList.toggle("on",!!U)}
+function open(){rA();q("#am").classList.add("open")}
+function close(){q("#am").classList.remove("open");clearInterval(poll);DEL=false;NOTE=""}
+q("#am").onclick=e=>{if(e.target.id=="am")close()};document.addEventListener("keydown",e=>{if(e.key=="Escape")close()});
+function sw(k,t,on){return `<div class="sw"><span>${t}</span><button data-sw="${k}" class="${on?"on":""}" aria-label="${t}"></button></div>`}
+function rA(){const a=A(),d=q("#ad");d.dir=L=="ar"?"rtl":"ltr";
+ if(!U||mode=="reset"){const tm=`<p class="s" style="font-size:12px;margin-top:12px">${a.terms} <a href="/terms">${a.tt}</a> ${a.and} <a href="/privacy">${a.pp}</a></p>`;
+  if(mode=="forgot"||mode=="reset"){const rs=mode=="reset";d.innerHTML=`<button class="x" id="cl">×</button><h2>Fursa</h2><p class="s">${rs?a.np:a.fs}</p>
+  <form id="af">${rs?`<label>${a.np}</label><input type="password" id="ap" minlength="8" autocomplete="new-password" placeholder="${a.pwh}" required>`:`<label>${a.email}</label><input type="email" id="ae" autocomplete="email" required>`}<div class="err" id="er"></div><p class="ok" id="okm"></p><button class="btn" id="go">${rs?a.rset:a.fsend}</button></form><button class="btn alt" id="bk">${a.back}</button>`;
+   q("#cl").onclick=close;q("#bk").onclick=()=>{mode="login";rA()};
+   q("#af").onsubmit=async e=>{e.preventDefault();q("#go").disabled=true;q("#er").textContent="";
+    const r=rs?await api("POST","/reset",{token:RT,password:q("#ap").value}):await api("POST","/forgot",{email:q("#ae").value});
+    if(r.ok){if(rs){RT="";mode="login";NOTE=a.rok;rA()}else{q("#okm").textContent=a.fok}}else{q("#er").textContent=a["e_"+r.j.error]||a.e_x;q("#go").disabled=false}};return}
+  d.innerHTML=`<button class="x" id="cl">×</button><h2>Fursa</h2><p class="s">${a.acs}</p>${NOTE?`<p class="ok">${NOTE}</p>`:""}<div class="tabs"><button data-m="login" class="${mode=="login"?"on":""}">${a.si}</button><button data-m="signup" class="${mode=="signup"?"on":""}">${a.su}</button></div>
+ <form id="af"><label>${a.email}</label><input type="email" id="ae" autocomplete="email" required><label>${a.pw}</label><input type="password" id="ap" minlength="8" autocomplete="${mode=="login"?"current-password":"new-password"}" placeholder="${a.pwh}" required><div class="err" id="er"></div><button class="btn" id="go">${mode=="login"?a.login:a.signup}</button></form>
+ ${mode=="login"?`<p class="s" style="margin-top:12px"><a href="#" id="fg">${a.forgot}</a></p>`:tm}`;NOTE="";
+  q("#cl").onclick=close;d.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{mode=b.dataset.m;rA()});if(q("#fg"))q("#fg").onclick=e=>{e.preventDefault();mode="forgot";rA()};
+  q("#af").onsubmit=async e=>{e.preventDefault();q("#go").disabled=true;const r=await api("POST","/"+mode,{email:q("#ae").value,password:q("#ap").value,lang:L});
+   if(r.ok){await adopt(r.j.user)}else{q("#er").textContent=a["e_"+r.j.error]||a.e_x;q("#go").disabled=false}};return}
+ const cs=(CLIST||[]).map(c=>`<option value="${c.code}" ${U.country==c.code?"selected":""}>${c[L]}</option>`).join("");
+ const ty=["internship","scholarship","hackathon","job","certificate"].map(t=>`<button data-t="${t}" class="${U.types.includes(t)?"on":""}">${a.tl[t]}</button>`).join("");
+ d.innerHTML=`<button class="x" id="cl">×</button><h2>${a.acct}</h2><p class="s">${U.email}</p>${NOTE?`<p class="ok">${NOTE}</p>`:""}<p class="s">${a.acs}</p>
+ <label>${a.country}</label><select id="pc" style="width:100%"><option value="">${a.any}</option>${cs}</select>
+ <label>${a.types}</label><div class="tchips">${ty}</div><label>${a.kw}</label><input id="pk" value="${U.keywords.join(", ").replace(/"/g,"&quot;")}" placeholder="${a.kwh}">
+ ${sw("remote",a.remote,U.remote)}${sw("active",a.alerts,U.active)}${sw("digest",a.digest,U.mode=="digest")}${sw("remind",a.remind,U.remind)}
+ ${U.verified||!NV?"":`<div class="sec"><p class="s">${a.unv}. ${a.vun}</p><p class="ok" id="vm"></p><button class="btn alt" id="rv">${a.vres}</button></div>`}<div class="sec"><label style="margin-top:12px">${a.tg}</label>${U.telegram?`<p class="ok">✓ ${a.tgon}</p><button class="btn alt" id="tu">${a.tgoff}</button>`:(link?`<p class="s">${a.tgw}</p><a class="btn tgl" id="tl" href="${link}" target="_blank" rel="noopener">${a.tgopen}</a>`:`<p class="s">${a.tgs}</p><button class="btn" id="tc" ${BOT&&(U.verified||!NV)?"":"disabled"}>${a.tgc}</button>`)}</div>
+ <button class="btn alt" id="lo">${a.out}</button>
+ ${DEL?`<div class="sec"><p class="s">${a.delw}</p><input type="password" id="dp" placeholder="${a.pw}" autocomplete="current-password"><div class="err" id="er"></div><button class="btn alt" id="dc" style="color:#ff6b6b">${a.delc}</button></div>`:`<p class="s" style="margin-top:14px;font-size:13px"><a href="#" id="dl">${a.del}</a> · <a href="/privacy">${a.pp}</a> · <a href="/terms">${a.tt}</a></p>`}`;
+ if(q("#rv"))q("#rv").onclick=async()=>{const r=await api("POST","/resend");q("#vm").textContent=r.ok?a.vsent:(a["e_"+r.j.error]||a.e_x)};
+ if(q("#dl"))q("#dl").onclick=e=>{e.preventDefault();DEL=true;rA()};
+ if(q("#dc"))q("#dc").onclick=async()=>{const r=await api("DELETE","/account",{password:q("#dp").value});if(r.ok){U=null;link=null;DEL=false;SAVED=new Set();localStorage.saved="[]";clearInterval(poll);btn();mode="login";rA();window.__page_render()}else q("#er").textContent=a["e_"+r.j.error]||a.e_x};
+ q("#cl").onclick=close;q("#lo").onclick=async()=>{await api("POST","/logout");U=null;link=null;clearInterval(poll);btn();rA()};
+ q("#pc").onchange=e=>save({country:e.target.value||null});q("#pk").onchange=e=>save({keywords:e.target.value});
+ d.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{const s=new Set(U.types);s.has(b.dataset.t)?s.delete(b.dataset.t):s.add(b.dataset.t);save({types:[...s]})});
+ d.querySelectorAll("[data-sw]").forEach(b=>b.onclick=()=>{const k=b.dataset.sw;save(k=="digest"?{mode:U.mode=="digest"?"instant":"digest"}:{[k]:!U[k]})});
+ if(q("#tc"))q("#tc").onclick=async()=>{const r=await api("POST","/link-token");if(r.ok){link=r.j.url;rA();watch()}else if(r.j.error=="email_unverified"){U.verified=false;rA()}};
+ if(q("#tu"))q("#tu").onclick=async()=>{await api("DELETE","/telegram");U.telegram=false;link=null;rA()};
+ if(link&&!U.telegram)watch()}
+function watch(){clearInterval(poll);poll=setInterval(async()=>{const r=await api("GET","/me");if(r.j.user&&r.j.user.telegram){U=r.j.user;link=null;clearInterval(poll);rA()}},3000)}
+async function save(p){const r=await api("PUT","/prefs",p);if(r.ok){U=r.j.user;sync();rA()}}
+function sync(){if(!U)return;st.c=U.country||"";st.remote=!!U.remote;fillCountry();window.__page_render()}
+async function adopt(u){U=u;const loc=JSON.parse(localStorage.saved||"[]");for(const id of loc)if(!U.saved.includes(id))await api("POST","/saved",{id});const r=await api("GET","/me");U=r.j.user;SAVED=new Set(U.saved);localStorage.saved=JSON.stringify([...SAVED]);sync();btn();rA()}
+q("#lang").addEventListener("click",()=>{btn();if(q("#am").classList.contains("open"))rA()});
+q("#grid").addEventListener("click",e=>{const b=e.target.closest(".save");if(b&&U)api(SAVED.has(b.dataset.id)?"POST":"DELETE","/saved",{id:b.dataset.id})});
+async function hashLink(){const m=location.hash.match(/^#(verify|reset)=([\w\-]+)$/);if(!m)return;history.replaceState(null,"",location.pathname);
+ if(m[1]=="reset"){RT=m[2];mode="reset";open()}else{const r=await api("POST","/verify",{token:m[2]});NOTE=r.ok?A().vok:A().vbad;if(U&&r.ok)U.verified=true;if(!U)mode="login";open()}}
+addEventListener("hashchange",hashLink);
+api("GET","/me").then(r=>{if(!r.ok||!("user" in r.j))return;BOT=r.j.bot||"";NV=r.j.verify!==false;U=r.j.user;btn();hashLink();if(U){SAVED=new Set(U.saved);localStorage.saved=JSON.stringify([...SAVED]);const t=setInterval(()=>{if(typeof DATA!="undefined"&&DATA.length){clearInterval(t);sync()}},200)}}).catch(()=>{});
+})();
+</script>
+<script>
+/* pick up newly published listings without a manual reload */
+(function(){let last=null;async function chk(){try{const d=await fetch("data.json",{cache:"no-store"}).then(r=>r.json());if(last&&d.updated!==last&&typeof DATA!="undefined"){DATA=d.items;render()}last=d.updated}catch(e){}}
+setTimeout(chk,3000);setInterval(()=>{if(!document.hidden)chk()},20*60*1000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)chk()})})();
+</script>
+</body></html>

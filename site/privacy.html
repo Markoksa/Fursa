@@ -1,0 +1,56 @@
+<!doctype html><html data-show="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><style>
+:root{--bg:#0a0912;--card:#161326;--line:#2a2545;--tx:#f3f1ff;--mut:#9b95bd;--ac:#c6ff3d}
+[data-theme=light]{--bg:#f6f4ff;--card:#fff;--line:#ddd6fb;--tx:#17132b;--mut:#6b6690;--ac:#5b21b6}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--tx);font:16px/1.7 Inter,"IBM Plex Sans Arabic",system-ui,sans-serif}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:28px 20px 80px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;gap:10px}
+.top a,.top button{color:var(--tx);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;height:40px;padding:0 16px;display:inline-flex;align-items:center;font:600 13px inherit;font-family:inherit;cursor:pointer}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.15;margin-bottom:6px}h1 em{font-style:normal;color:var(--ac)}
+h2{font-size:19px;margin:30px 0 8px}p,li{color:var(--mut)}li{margin:4px 0 4px 20px}[dir=rtl] li{margin:4px 20px 4px 0}
+.d{font-size:13px;color:var(--mut);margin-bottom:20px}.box{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:14px 18px;margin:16px 0}
+a{color:var(--ac)}body [lang]{display:none}[data-show=en] body [lang=en],[data-show=ar] body [lang=ar]{display:block}
+[data-show=en] body li[lang=en],[data-show=ar] body li[lang=ar]{display:list-item}
+</style></head>
+<body data-en="Privacy · Fursa" data-ar="الخصوصية · فرصة"><div class="w"><div class="top"><a href="/">← Fursa · فرصة</a><button id="lg">EN / عربي</button></div>
+<h1 lang="en">Privacy</h1><h1 lang="ar">الخصوصية</h1>
+<p class="d" lang="en">Last updated: December 2026. Operator: {{OPERATOR}}. Contact: {{CONTACT}}</p>
+<div class="box" lang="en"><p>Short version: we keep only what the account needs, we do not sell it, there are no ads or trackers, and you can delete everything yourself from your account page.</p></div>
+<h2 lang="en">What we collect</h2>
+<ul><li lang="en">Account: your email and a password stored only as a salted scrypt hash. We cannot read your password.</li>
+<li lang="en">Settings: country, listing types, keywords, alert options and the listings you save.</li>
+<li lang="en">Telegram, only if you link it: your Telegram chat ID, used to send you alerts and run the bot. We do not get your phone number or your contacts.</li>
+<li lang="en">Technical: a login session (random token, stored hashed on our side), and your IP address in short-lived counters that limit sign-in and sign-up attempts.</li></ul>
+<h2 lang="en">What we do not collect</h2><p lang="en">No analytics, no advertising cookies, no third-party trackers, no payment data.</p>
+<h2 lang="en">Cookies and browser storage</h2><p lang="en">One essential cookie keeps you signed in (HttpOnly, 30 days). Your browser also stores your language, theme and saved listings on your device. Nothing else.</p>
+<h2 lang="en">Who else touches your data</h2>
+<ul><li lang="en">Telegram, if you use the bot: messages pass through Telegram under its own privacy policy.</li>
+<li lang="en">Our email provider, only to deliver the confirmation and password reset emails to you.</li>
+<li lang="en">Our hosting provider, which runs the server.</li></ul><p lang="en">We do not sell or share your data with anyone else. We disclose it only if the law requires it.</p>
+<h2 lang="en">Listings</h2><p lang="en">Listings come from public sources and their links go to the original pages. We are not affiliated with the organisations that post them.</p>
+<h2 lang="en">How long we keep it</h2><p lang="en">As long as your account exists. Unconfirmed sessions expire after 30 days. Confirmation and reset links expire in 24 hours and 1 hour.</p>
+<h2 lang="en">Your rights</h2><p lang="en">You can change your settings, disconnect Telegram and delete your account at any time from the account window on the site. Deleting removes your email, password hash, settings, saved listings and Telegram link from our database right away. You can also write to us to ask for a copy of your data or a correction.</p>
+<h2 lang="en">Children</h2><p lang="en">Fursa is for people 16 and older.</p>
+<h2 lang="en">Changes</h2><p lang="en">If we change this page in a way that matters, we will say so on the site before it applies.</p><p class="d" lang="ar">آخر تحديث: ديسمبر ٢٠٢٦. المشغّل: {{OPERATOR}}. التواصل: {{CONTACT}}</p>
+<div class="box" lang="ar"><p>باختصار: بنحتفظ بس بالمطلوب للحساب، مش بنبيع بياناتك، مفيش إعلانات ولا تتبع، وتقدر تمسح كل حاجة بنفسك من صفحة حسابك.</p></div>
+<h2 lang="ar">إيه اللي بنجمعه</h2>
+<ul><li lang="ar">الحساب: الإيميل وكلمة السر متخزنة كبصمة مشفرة (scrypt) بس. مش بنقدر نقرأ كلمة السر.</li>
+<li lang="ar">الإعدادات: البلد وأنواع الفرص والكلمات وخيارات التنبيه والفرص اللي حفظتها.</li>
+<li lang="ar">تيليجرام، لو ربطته بس: رقم المحادثة (chat ID) عشان نبعتلك التنبيهات ونشغل البوت. مش بنحصل على رقم تليفونك ولا جهات اتصالك.</li>
+<li lang="ar">تقني: جلسة الدخول (رمز عشوائي متخزن مشفر عندنا)، وعنوان الـIP في عدادات قصيرة المدة بتحد محاولات الدخول والتسجيل.</li></ul>
+<h2 lang="ar">اللي مش بنجمعه</h2><p lang="ar">مفيش تحليلات، ولا كوكيز إعلانية، ولا متتبعات طرف ثالث، ولا بيانات دفع.</p>
+<h2 lang="ar">الكوكيز وتخزين المتصفح</h2><p lang="ar">كوكي واحد ضروري بيخليك مسجل دخول (HttpOnly لمدة ٣٠ يوم). المتصفح كمان بيخزن لغتك والثيم والفرص المحفوظة على جهازك. مفيش غير كده.</p>
+<h2 lang="ar">مين تاني بيلمس بياناتك</h2>
+<ul><li lang="ar">تيليجرام، لو استخدمت البوت: الرسائل بتعدي عليه وفق سياسة الخصوصية بتاعته.</li>
+<li lang="ar">مزود الإيميل عندنا، بس عشان يوصلك رسائل التأكيد وإعادة كلمة السر.</li>
+<li lang="ar">مزود الاستضافة اللي بيشغل السيرفر.</li></ul><p lang="ar">مش بنبيع بياناتك ولا بنشاركها مع حد تاني. بنكشفها بس لو القانون طلب كده.</p>
+<h2 lang="ar">الفرص</h2><p lang="ar">الفرص من مصادر عامة وروابطها بتودي للصفحات الأصلية. إحنا مش تابعين للجهات اللي بتنشرها.</p>
+<h2 lang="ar">بنحتفظ بيها قد إيه</h2><p lang="ar">طول ما الحساب موجود. جلسات الدخول بتنتهي بعد ٣٠ يوم. روابط التأكيد وإعادة التعيين بتنتهي بعد ٢٤ ساعة وساعة.</p>
+<h2 lang="ar">حقوقك</h2><p lang="ar">تقدر تغير إعداداتك وتفصل تيليجرام وتمسح حسابك في أي وقت من نافذة الحساب في الموقع. المسح بيشيل الإيميل وبصمة كلمة السر والإعدادات والمحفوظات وربط تيليجرام من قاعدة بياناتنا فورا. وتقدر تكلمنا تطلب نسخة من بياناتك أو تصحيحها.</p>
+<h2 lang="ar">الأطفال</h2><p lang="ar">فرصة لمن عمره ١٦ سنة أو أكتر.</p>
+<h2 lang="ar">التعديلات</h2><p lang="ar">لو غيرنا الصفحة دي بشكل مهم هنوضح ده في الموقع قبل ما يتطبق.</p>
+<p class="d" style="margin-top:40px"><a href="/privacy">Privacy · الخصوصية</a> · <a href="/terms">Terms · الشروط</a></p></div><script>
+(function(){var l=localStorage.lang||((navigator.language||"").startsWith("ar")?"ar":"en");var t=localStorage.theme;if(t)document.documentElement.dataset.theme=t;
+function s(x){document.documentElement.dataset.show=x;document.documentElement.lang=x;document.documentElement.dir=x=="ar"?"rtl":"ltr";document.title=x=="ar"?document.body.dataset.ar:document.body.dataset.en;localStorage.lang=x}
+s(l);document.getElementById("lg").onclick=function(){s(document.documentElement.dataset.show=="ar"?"en":"ar")}})();
+</script></body></html>

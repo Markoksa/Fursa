@@ -1,0 +1,35 @@
+رفع مشروع فرصة على جيت هاب (بالبانر والشكل النهائي)
+
+1) اعمل الريبو:
+   - github.com ثم New repository.
+   - الاسم: fursa
+   - Public.
+   - متعلمش على Add a README (إحنا هنرفع بتاعنا).
+   - Create repository.
+
+2) ارفع كود المشروع:
+   - فك ضغط fursa.zip (بتاع الكود) على جهازك.
+   - افتح github.com/Markoksa/fursa ثم Add file ثم Upload files.
+   - اسحب كل اللي جوه الفولدر: fursa و site و tests و scripts و README.md و DEPLOY-ar.md و .github
+   - ملحوظة: لو الموقع رفض فولدر .github (لأنه مخفي)، ارفعه لوحده: اعمل New file واكتب اسمه .github/workflows/refresh.yml والصق محتواه من الملف. ده مسؤول عن تحديث الفرص يوميًا، والموقع شغال من غيره برضه.
+   - Commit message: Fursa v1 ثم Commit changes.
+
+3) ارفع شكل العرض (من الحزمة دي):
+   - Upload files تاني، واسحب فولدر assets كله (فيه البانر والصور).
+   - وبعدين افتح README.md اللي في الحزمة دي، انسخ محتواه، وافتح README.md على جيت هاب واضغط القلم (Edit)، امسح اللي فيه والصق، Commit changes.
+
+4) صورة المشاركة (Social preview):
+   - Settings في الريبو، نازل لـ Social preview، اضغط Edit وارفع docs/social-preview.png
+
+5) الوصف والمواضيع (Topics):
+   - في صفحة الريبو اضغط على الترس جنب About.
+   - انسخ الوصف والمواضيع من ملف docs/REPO-SETTINGS.md والصقهم، وسيب Website فاضي لحد ما الموقع يتنشر.
+
+6) اختياري: التحديث اليومي
+   - لو رفعت .github: افتح تاب Actions وفعّلها. هتجدد site/data.json كل يوم لوحدها.
+   - لو عايز التنبيهات من GitHub نفسه: Settings ثم Secrets and variables ثم Actions وضيف secret اسمه TELEGRAM_BOT_TOKEN. (متبعتهوش في أي شات.)
+
+7) اختياري: رخصة
+   - مفيش ملف LICENSE في المشروع. لو عايز الناس تستخدم الكود، ضيف رخصة MIT من Add file (جيت هاب بيقترحها).
+
+ملاحظة: البانر بيتغير لوحده مع وضع جيت هاب (فاتح/غامق) ومتحرك. لو الحركة مش شغالة عند حد، ملفات PNG ثابتة موجودة في assets (banner-dark.png و banner-light.png) ممكن تبدل بيها في أول سطر في README.md
